@@ -20,7 +20,7 @@ Country Sales API V2 — это программный интерфейс **то
 - **Прочитать визиты агентов** с признаками фотоотчёта/GPS и суммами заказов (`getVisit`)
 
 > Для записи (создание заказов, синхронизация справочников, складские и финансовые операции)
-> используйте **[SalesDoc API V2](https://github.com/azizkh/sd/blob/master/api-docs/ru/README.md)**.
+> используйте **[SalesDoc API V2](https://github.com/Clever91/salesdoc-api-doc/blob/main/ru/README.md)**.
 
 ### Основные принципы
 

@@ -18,9 +18,9 @@ convention as its sibling. If you are unsure which API to use, start at the hub.
 
 | Document | What it is |
 |----------|------------|
-| **[SalesDoc API V2](https://github.com/azizkh/sd/blob/master/api-docs/en/README.md)** | The full read/write integration surface (~80 GET/SET methods: references, orders, warehouse, finance, photos). |
+| **[SalesDoc API V2](https://github.com/Clever91/salesdoc-api-doc/blob/main/en/README.md)** | The full read/write integration surface (~80 GET/SET methods: references, orders, warehouse, finance, photos). |
 | **[Country Sales API V2](README.md)** | *(this document)* A focused read API over a country instance: login, filials, agents, clients, visits. |
-| **[API hub](https://github.com/azizkh/salesdoc-api-docs)** | A landing page that explains both APIs and when to use which. |
+| **[API hub](https://github.com/Clever91/salesdoc-docs)** | A landing page that explains both APIs and when to use which. |
 
 ---
 

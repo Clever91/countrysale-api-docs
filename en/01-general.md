@@ -20,7 +20,7 @@ country's filials (branches)** through a single endpoint. It lets you:
 - **Read agent visits** with photo-report / GPS flags and order totals (`getVisit`)
 
 > For write-back (creating orders, syncing references, warehouse and finance operations) use
-> the **[SalesDoc API V2](https://github.com/azizkh/sd/blob/master/api-docs/en/README.md)**.
+> the **[SalesDoc API V2](https://github.com/Clever91/salesdoc-api-doc/blob/main/en/README.md)**.
 
 ### Core principles
 

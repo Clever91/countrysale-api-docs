@@ -19,9 +19,9 @@ Country Sales API V2 входит в семейство интеграционн
 
 | Документ | Что это |
 |----------|---------|
-| **[SalesDoc API V2](https://github.com/azizkh/sd/blob/master/api-docs/ru/README.md)** | Полная интеграция на чтение и запись (~80 методов GET/SET: справочники, заказы, склад, финансы, фото). |
+| **[SalesDoc API V2](https://github.com/Clever91/salesdoc-api-doc/blob/main/ru/README.md)** | Полная интеграция на чтение и запись (~80 методов GET/SET: справочники, заказы, склад, финансы, фото). |
 | **[Country Sales API V2](README.md)** | *(этот документ)* Узкий API на чтение по страновой инсталляции: вход, филиалы, агенты, клиенты, визиты. |
-| **[API hub](https://github.com/azizkh/salesdoc-api-docs)** | Стартовая страница, объясняющая оба API и когда какой применять. |
+| **[API hub](https://github.com/Clever91/salesdoc-docs)** | Стартовая страница, объясняющая оба API и когда какой применять. |
 
 ---
 

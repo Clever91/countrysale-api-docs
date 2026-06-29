@@ -8,5 +8,5 @@ Choose language / Выберите язык:
 ---
 
 > Part of the **SalesDoc** integration API family. See also the
-> [SalesDoc API V2](https://github.com/azizkh/sd/blob/master/api-docs/en/README.md)
-> and the [API hub](https://github.com/azizkh/salesdoc-api-docs) that introduces both.
+> [SalesDoc API V2](https://github.com/Clever91/salesdoc-api-doc/blob/main/en/README.md)
+> and the [API hub](https://github.com/Clever91/salesdoc-docs) that introduces both.
